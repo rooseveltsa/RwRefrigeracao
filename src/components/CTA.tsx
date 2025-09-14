@@ -9,12 +9,12 @@ export const CTA = () => {
         <p className="text-blue-100 mb-8 max-w-2xl mx-auto">
           Entre em contato agora mesmo pelo WhatsApp. Agende uma visita técnica e tenha a tranquilidade de contar com quem realmente entende do assunto.
         </p>
-        <a href="https://wa.me/5561985061247?text=Olá! Preciso de um conserto para meu equipamento de refrigeração." target="_blank" rel="noopener noreferrer">
-          <Button size="lg" variant="secondary" className="bg-white text-blue-600 hover:bg-gray-100">
+        <Button asChild size="lg" variant="secondary" className="bg-white text-blue-600 hover:bg-gray-100">
+          <a href="https://wa.me/5561985061247?text=Olá! Preciso de um conserto para meu equipamento de refrigeração." target="_blank" rel="noopener noreferrer">
             <MessageCircle className="mr-2 h-5 w-5" />
             Agendar Visita Técnica
-          </Button>
-        </a>
+          </a>
+        </Button>
       </div>
     </section>
   );

@@ -12,12 +12,12 @@ export const Hero = () => {
         <p className="text-lg md:text-xl mb-8 max-w-3xl mx-auto">
           Não deixe que isso atrapalhe seu dia ou seu negócio! Na RW Refrigeração, resolvemos seu problema com agilidade e eficiência.
         </p>
-        <a href="https://wa.me/5561985061247?text=Olá! Preciso de um conserto para meu equipamento de refrigeração." target="_blank" rel="noopener noreferrer">
-          <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white">
+        <Button asChild size="lg" className="bg-green-500 hover:bg-green-600 text-white">
+          <a href="https://wa.me/5561985061247?text=Olá! Preciso de um conserto para meu equipamento de refrigeração." target="_blank" rel="noopener noreferrer">
             <MessageCircle className="mr-2 h-5 w-5" />
             Chamar no WhatsApp
-          </Button>
-        </a>
+          </a>
+        </Button>
       </div>
     </section>
   );
