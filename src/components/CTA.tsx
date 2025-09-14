@@ -3,7 +3,7 @@ import { MessageCircle } from "lucide-react";
 
 export const CTA = () => {
   return (
-    <section className="bg-blue-600 text-white">
+    <section id="contact" className="bg-blue-600 text-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12 text-center">
         <h2 className="text-3xl font-bold mb-4">Não espere seu prejuízo aumentar!</h2>
         <p className="text-blue-100 mb-8 max-w-2xl mx-auto">
